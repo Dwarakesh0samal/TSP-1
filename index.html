@@ -358,6 +358,16 @@
                   {{bullet}}
                 </li>
               </ul>
+              <div ng-if="job.letter" class="mt-5">
+                <a ng-href="{{job.letter}}" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-2 px-4 py-2 rounded-full dyn-badge text-xs font-bold uppercase tracking-wider border dyn-border hover:opacity-80 transition">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z"></path>
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 13h6m-6 4h4"></path>
+                  </svg>
+                  View Experience Letter
+                </a>
+              </div>
             </div>
           </div>
         </div>
@@ -436,7 +446,7 @@
         <div class="flex gap-8 mb-6 md:mb-0 font-semibold uppercase tracking-widest text-xs">
           <a href="https://www.linkedin.com/in/trilokesh-samal-61b358140/" target="_blank" rel="noopener noreferrer" class="dyn-link-hover transition">LinkedIn</a>
         </div>
-        <p>© 2024 Trilokesh Samal. Built with Angular &amp; Tailwind CSS</p>
+        <p>© 2026 Trilokesh Samal. Built with Angular &amp; Tailwind CSS</p>
       </div>
     </div>
   </footer>
@@ -458,14 +468,24 @@
 
       ctrl.experience = [
         {
-          role: "Business Manager – Strategy & Operations",
-          company: "Livspace India Pvt Ltd",
-          period: "May 2024 – Present",
+          role: "Design Manager",
+          company: "Decorpot",
+          period: "Sep 2026 – Present",
           highlights: [
-            "Orchestrate regional business growth strategies and end-to-end design operations.",
-            "Formulate and execute structured training frameworks for creative and technical teams.",
-            "Successfully maintaining a strict 100% Client Satisfaction (CSAT) score.",
-            "Optimizing Net Promoter Scores (NPS) to directly match global corporate standards."
+            "Manage end-to-end design operations, coordinating creative execution and delivery workflows.",
+            "Oversee cross-functional design teams and operational schedules to ensure timely, quality project outcomes."
+          ]
+        },
+        {
+          role: "Business Manager – Sales",
+          company: "Livspace India Pvt Ltd",
+          period: "Apr 2024 – Sep 2026",
+          letter: "Livspace_Experience_Letter.pdf",
+          highlights: [
+            "Orchestrated regional business growth strategies and end-to-end design operations.",
+            "Formulated and executed structured training frameworks for creative and technical teams.",
+            "Maintained a strict 100% Client Satisfaction (CSAT) score across managed portfolios.",
+            "Optimized Net Promoter Scores (NPS) to align with global corporate standards."
           ]
         },
         {
